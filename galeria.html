@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería · BYTEC SECURITY SPA</title>
+<meta name="description" content="Galería de proyectos e instalaciones de BYTEC SECURITY: cámaras IP, salas de monitoreo, control de acceso, redes empresariales e instalaciones en terreno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<nav class="nav nav--light-start" id="nav">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="BYTEC SECURITY inicio">
+      <img class="brand-logo brand-logo--color" src="assets/bytec-logo-color.png" alt="BYTEC SECURITY">
+      <img class="brand-logo brand-logo--white" src="assets/bytec-logo-white.png" alt="BYTEC SECURITY">
+    </a>
+    <div class="navlinks">
+      <a class="navlink" href="index.html">Inicio</a>
+      <a class="navlink" href="quienes-somos.html">Quiénes Somos</a>
+      <a class="navlink" href="servicios.html">Servicios</a>
+      <a class="navlink" href="proyectos.html">Proyectos</a>
+      <a class="navlink active" href="galeria.html">Galería</a>
+      <a class="navlink" href="contacto.html">Contacto</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="https://wa.me/56992947511?text=Hola%20BYTEC%20SECURITY%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">Solicitar Cotización</a>
+      <button class="nav-burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Inicio</a>
+  <a href="quienes-somos.html">Quiénes Somos</a>
+  <a href="servicios.html">Servicios</a>
+  <a href="proyectos.html">Proyectos</a>
+  <a href="galeria.html">Galería</a>
+  <a href="contacto.html">Contacto</a>
+  <a class="btn btn-primary" href="https://wa.me/56992947511?text=Hola%20BYTEC%20SECURITY%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">Solicitar Cotización</a>
+</div>
+
+<header class="page-hero">
+  <div class="grid-tex"></div>
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Inicio</a><span class="sep">/</span><span>Galería</span></div>
+    <h1>Galería de proyectos <br>e instalaciones</h1>
+    <p>Una muestra de nuestro trabajo en terreno. Filtra por categoría y haz clic en cualquier imagen para ampliarla. Cada espacio es editable — arrastra tus propias fotos.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="gal-filters reveal">
+      <button class="gal-filter active" data-cat="all">Todos</button>
+      <button class="gal-filter" data-cat="camaras">Cámaras</button>
+      <button class="gal-filter" data-cat="alarmas">Alarmas</button>
+      <button class="gal-filter" data-cat="acceso">Control de Acceso</button>
+      <button class="gal-filter" data-cat="redes">Redes</button>
+      <button class="gal-filter" data-cat="proyectos">Proyectos Ejecutados</button>
+    </div>
+
+    <div class="gallery reveal">
+      <!-- Cámaras -->
+      <div class="gal-item" data-cat="camaras" data-title="Cámara IP de exterior"><div class="gal-media h-m"><image-slot class="media-poster is-video" id="g01" shape="rect" fit="cover" placeholder="Cámara IP exterior"></image-slot></div><span class="gal-tag">Cámaras</span><div class="gal-ov"><span class="gal-cap">Cámara IP de exterior</span></div></div>
+      <div class="gal-item" data-cat="camaras" data-title="Domo PTZ instalado"><div class="gal-media h-l"><image-slot class="media-poster is-video" id="g02" shape="rect" fit="cover" placeholder="Domo PTZ"></image-slot></div><span class="gal-tag">Cámaras</span><div class="gal-ov"><span class="gal-cap">Domo PTZ instalado</span></div></div>
+      <div class="gal-item" data-cat="proyectos" data-title="Sala de monitoreo / videowall"><div class="gal-media h-m"><image-slot class="media-poster is-monitor" id="g03" shape="rect" fit="cover" placeholder="Sala de monitoreo"></image-slot></div><span class="gal-tag">Proyectos</span><div class="gal-ov"><span class="gal-cap">Sala de monitoreo</span></div></div>
+      <div class="gal-item" data-cat="redes" data-title="Rack de comunicaciones"><div class="gal-media h-s"><image-slot class="media-poster is-net" id="g04" shape="rect" fit="cover" placeholder="Rack de red"></image-slot></div><span class="gal-tag">Redes</span><div class="gal-ov"><span class="gal-cap">Rack de comunicaciones</span></div></div>
+      <div class="gal-item" data-cat="acceso" data-title="Lector biométrico"><div class="gal-media h-m"><image-slot class="media-poster is-access" id="g05" shape="rect" fit="cover" placeholder="Lector biométrico"></image-slot></div><span class="gal-tag">Acceso</span><div class="gal-ov"><span class="gal-cap">Lector biométrico</span></div></div>
+      <div class="gal-item" data-cat="alarmas" data-title="Panel de alarma"><div class="gal-media h-l"><image-slot class="media-poster is-alarm" id="g06" shape="rect" fit="cover" placeholder="Panel de alarma"></image-slot></div><span class="gal-tag">Alarmas</span><div class="gal-ov"><span class="gal-cap">Panel de alarma</span></div></div>
+      <div class="gal-item" data-cat="camaras" data-title="CCTV en faena"><div class="gal-media h-s"><image-slot class="media-poster is-video" id="g07" shape="rect" fit="cover" placeholder="CCTV en faena"></image-slot></div><span class="gal-tag">Cámaras</span><div class="gal-ov"><span class="gal-cap">CCTV en faena</span></div></div>
+      <div class="gal-item" data-cat="redes" data-title="Tendido de fibra óptica"><div class="gal-media h-m"><image-slot class="media-poster is-net" id="g08" shape="rect" fit="cover" placeholder="Fibra óptica"></image-slot></div><span class="gal-tag">Redes</span><div class="gal-ov"><span class="gal-cap">Tendido de fibra óptica</span></div></div>
+      <div class="gal-item" data-cat="proyectos" data-title="Centro de control"><div class="gal-media h-l"><image-slot class="media-poster is-monitor" id="g09" shape="rect" fit="cover" placeholder="Centro de control"></image-slot></div><span class="gal-tag">Proyectos</span><div class="gal-ov"><span class="gal-cap">Centro de control</span></div></div>
+      <div class="gal-item" data-cat="acceso" data-title="Torniquetes de acceso"><div class="gal-media h-m"><image-slot class="media-poster is-access" id="g10" shape="rect" fit="cover" placeholder="Torniquetes"></image-slot></div><span class="gal-tag">Acceso</span><div class="gal-ov"><span class="gal-cap">Torniquetes de acceso</span></div></div>
+      <div class="gal-item" data-cat="camaras" data-title="Cámara bullet nocturna"><div class="gal-media h-m"><image-slot class="media-poster is-video" id="g11" shape="rect" fit="cover" placeholder="Cámara bullet"></image-slot></div><span class="gal-tag">Cámaras</span><div class="gal-ov"><span class="gal-cap">Cámara bullet nocturna</span></div></div>
+      <div class="gal-item" data-cat="alarmas" data-title="Sensor perimetral"><div class="gal-media h-s"><image-slot class="media-poster is-alarm" id="g12" shape="rect" fit="cover" placeholder="Sensor perimetral"></image-slot></div><span class="gal-tag">Alarmas</span><div class="gal-ov"><span class="gal-cap">Sensor perimetral</span></div></div>
+      <div class="gal-item" data-cat="redes" data-title="WiFi empresarial"><div class="gal-media h-l"><image-slot class="media-poster is-net" id="g13" shape="rect" fit="cover" placeholder="Access point WiFi"></image-slot></div><span class="gal-tag">Redes</span><div class="gal-ov"><span class="gal-cap">WiFi empresarial</span></div></div>
+      <div class="gal-item" data-cat="acceso" data-title="Control facial"><div class="gal-media h-m"><image-slot class="media-poster is-access" id="g14" shape="rect" fit="cover" placeholder="Reconocimiento facial"></image-slot></div><span class="gal-tag">Acceso</span><div class="gal-ov"><span class="gal-cap">Control facial</span></div></div>
+      <div class="gal-item" data-cat="proyectos" data-title="Instalación en terreno"><div class="gal-media h-s"><image-slot class="media-poster is-monitor" id="g15" shape="rect" fit="cover" placeholder="Instalación en terreno"></image-slot></div><span class="gal-tag">Proyectos</span><div class="gal-ov"><span class="gal-cap">Instalación en terreno</span></div></div>
+      <div class="gal-item" data-cat="camaras" data-title="Videovigilancia urbana"><div class="gal-media h-l"><image-slot class="media-poster is-video" id="g16" shape="rect" fit="cover" placeholder="Videovigilancia urbana"></image-slot></div><span class="gal-tag">Cámaras</span><div class="gal-ov"><span class="gal-cap">Videovigilancia urbana</span></div></div>
+      <div class="gal-item" data-cat="alarmas" data-title="Comunicador 4G"><div class="gal-media h-m"><image-slot class="media-poster is-alarm" id="g17" shape="rect" fit="cover" placeholder="Comunicador 4G"></image-slot></div><span class="gal-tag">Alarmas</span><div class="gal-ov"><span class="gal-cap">Comunicador 4G</span></div></div>
+      <div class="gal-item" data-cat="redes" data-title="Cableado estructurado"><div class="gal-media h-s"><image-slot class="media-poster is-net" id="g18" shape="rect" fit="cover" placeholder="Cableado estructurado"></image-slot></div><span class="gal-tag">Redes</span><div class="gal-ov"><span class="gal-cap">Cableado estructurado</span></div></div>
+      <div class="gal-item" data-cat="acceso" data-title="Acceso con tarjeta RFID"><div class="gal-media h-m"><image-slot class="media-poster is-access" id="g19" shape="rect" fit="cover" placeholder="Tarjeta RFID"></image-slot></div><span class="gal-tag">Acceso</span><div class="gal-ov"><span class="gal-cap">Acceso con tarjeta RFID</span></div></div>
+      <div class="gal-item" data-cat="proyectos" data-title="Monitoreo multisitio"><div class="gal-media h-m"><image-slot class="media-poster is-monitor" id="g20" shape="rect" fit="cover" placeholder="Monitoreo multisitio"></image-slot></div><span class="gal-tag">Proyectos</span><div class="gal-ov"><span class="gal-cap">Monitoreo multisitio</span></div></div>
+      <div class="gal-item" data-cat="camaras" data-title="Cámara IP interior"><div class="gal-media h-s"><image-slot class="media-poster is-video" id="g21" shape="rect" fit="cover" placeholder="Cámara IP interior"></image-slot></div><span class="gal-tag">Cámaras</span><div class="gal-ov"><span class="gal-cap">Cámara IP interior</span></div></div>
+      <div class="gal-item" data-cat="alarmas" data-title="Central de monitoreo de alarmas"><div class="gal-media h-l"><image-slot class="media-poster is-alarm" id="g22" shape="rect" fit="cover" placeholder="Central de alarmas"></image-slot></div><span class="gal-tag">Alarmas</span><div class="gal-ov"><span class="gal-cap">Central de monitoreo</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" aria-label="Cerrar">✕</button>
+  <div class="lb-stage"></div>
+  <div class="lb-cap"></div>
+</div>
+
+<!-- CTA -->
+<section class="section--tight">
+  <div class="container">
+    <div class="cta-band reveal" style="background:linear-gradient(120deg,var(--navy) 0%,var(--navy-700) 60%,var(--electric) 130%); color:#fff; border-radius:var(--radius-lg); padding:clamp(44px,6vw,72px); position:relative; overflow:hidden">
+      <div style="position:relative; display:flex; align-items:center; justify-content:space-between; gap:36px; flex-wrap:wrap">
+        <div>
+          <h2 style="color:#fff; font-size:clamp(28px,3.6vw,42px); max-width:600px">¿Quieres ver una solución como estas en tu empresa?</h2>
+          <p style="color:#cfe0f5; margin-top:14px; max-width:520px">Agenda una visita técnica y evaluación sin costo.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="https://wa.me/56992947511?text=Hola%20BYTEC%20SECURITY%2C%20me%20gustar%C3%ADa%20agendar%20una%20visita%20t%C3%A9cnica." target="_blank" rel="noopener">Agendar Visita</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img class="brand-logo brand-logo--white" src="assets/bytec-logo-white.png" alt="BYTEC SECURITY"></a>
+        <p class="footer-about">Soluciones tecnológicas y seguridad electrónica para empresas e instituciones. Videovigilancia, alarmas, control de acceso, redes y monitoreo remoto en todo Chile.</p>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Servicios</h4><ul><li><a href="servicios.html">Videovigilancia</a></li><li><a href="servicios.html">Alarmas</a></li><li><a href="servicios.html">Control de Acceso</a></li><li><a href="servicios.html">Redes y Telecom.</a></li><li><a href="servicios.html">Monitoreo</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="quienes-somos.html">Quiénes Somos</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="galeria.html">Galería</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Contacto</h4><ul class="foot-contact">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Puerto Montt, Chile</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +56 9 9294 7511</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> contacto@bytecsecurity.cl</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> ventas@bytecsecurity.cl</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div>© <span data-year>2026</span> BYTEC SECURITY SPA. Todos los derechos reservados.</div>
+      <div class="links"><a href="#">Política de Privacidad</a><a href="#">Términos y Condiciones</a><a href="https://bytecsecurity.cl" target="_blank" rel="noopener">bytecsecurity.cl</a></div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/56992947511?text=Hola%20BYTEC%20SECURITY%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <span class="wa-pulse"></span>
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C9.5 8.4 9 7 8.7 6.4c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2"/></svg>
+  <span class="wa-label">Escríbenos</span>
+</a>
+
+<script src="image-slot.js"></script>
+<script src="scripts/app.js"></script>
+</body>
+</html>
